@@ -7,3 +7,6 @@ __pycache__/
 donnees/
 .venv/
 venv/
+
+# Notes personnelles, gardées seulement sur mon PC
+RESUME_PROJET.md
