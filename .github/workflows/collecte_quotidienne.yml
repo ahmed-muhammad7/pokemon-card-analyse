@@ -11,6 +11,9 @@ on:
     # Tous les jours à 14h17 UTC (15h17 heure de Paris en hiver).
     # Cardmarket met ses prix à jour vers 12h30 UTC, on passe après.
     - cron: "17 14 * * *"
+    # Horaire de secours à 20h43 UTC (21h43 à Paris), au cas où GitHub
+    # aurait sauté le premier. Pas de doublon : le prix du jour est remplacé.
+    - cron: "43 20 * * *"
   workflow_dispatch:   # ajoute un bouton "Run workflow" pour lancer à la main
 
 jobs:
@@ -18,10 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le code du dépôt
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Installer Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"

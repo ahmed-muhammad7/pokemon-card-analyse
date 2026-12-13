@@ -36,4 +36,7 @@ Connexion Supabase : utiliser le « Session pooler » (IPv4), pas la connexion d
 
 ## Journal
 - 13/12/2026 : étapes 1 à 4 écrites. venv OK (Windows : Set-ExecutionPolicy RemoteSigned fait). Étape 1 testée en local : 862 cartes récupérées. .yml et .env.exemple envoyés à part (à placer à la main). Étape 2 OK : 862 cartes gardées, 0 erreur.
-  Supabase : projet « pokemon-card-analyse Project », id kxfhwgoqojwoecfhhvnm, région eu-west-2, RLS activé, accès API auto désactivé. Tables créées par Claude via le connecteur Supabase. .env OK (piège : il manquait « DATABASE_URL= »). Étape 3 OK : 862 prix en base le 13/12. Reste : étape 4 (placer le .yml, push GitHub, secret DATABASE_URL, Run workflow).
+  Supabase : projet « pokemon-card-analyse Project », id kxfhwgoqojwoecfhhvnm, région eu-west-2, RLS activé, accès API auto désactivé. Tables créées par Claude via le connecteur Supabase. .env OK (piège : il manquait « DATABASE_URL= »). Étape 3 OK : 862 prix en base le 13/12. Étape 4 OK : dépôt github.com/ahmed-muhammad7/pokemon-card-analyse, secret DATABASE_URL ajouté, 1er run GitHub réussi le 13/12 (02h49). Conseillé : passer à actions/checkout@v5 et setup-python@v6 (warning Node 20) et supprimer le dossier « Claude outputs » du dépôt.
+- PROCHAINE ÉTAPE : étape 5 (analyse) après 2-3 semaines d'historique (~3 janvier 2027).
+  Idées : 1) anomalies = prix du jour très loin de moyenne_30j (dispo dès J1) ; 2) tendances/hausses sur notre propre historique (prix_quotidiens).
+  TCGdex n'a PAS d'historique (juste avg1/7/30) ; API payantes avec historique écartées (construire l'historique soi-même = intérêt du projet).
